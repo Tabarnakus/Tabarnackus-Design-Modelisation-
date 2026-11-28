@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Design and Modelling of Self-Sorting Compartmentalized Saline Lakes in Endorheic Desert Depressions: Application to the Qattara Depression"
+type: software
+version: "1.0"
+date-released: "2026-11-28"
+authors:
+  - family-names: "Bélisle"
+    given-names: "Richard"
+    alias: "Tabarnakus"
+    affiliation: "Independent researcher, Québec, Canada"
+keywords:
+  - Qattara Depression
+  - saline lake
+  - endorheic basin
+  - water-salt balance
+  - seawater conveyance
+  - hypsometry
+  - brine management

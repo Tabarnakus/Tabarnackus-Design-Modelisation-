@@ -1,0 +1,13 @@
+{
+  "title": "Design and Modelling of Self-Sorting Compartmentalized Saline Lakes in Endorheic Desert Depressions: Application to the Qattara Depression",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "1.0",
+  "license": "cc-by-4.0",
+  "creators": [
+    {"name": "Bélisle, Richard", "affiliation": "Independent researcher, Québec, Canada"}
+  ],
+  "keywords": ["Qattara Depression", "saline lake", "endorheic basin", "water-salt balance", "seawater conveyance", "hypsometry", "brine management", "Chott Melrhir", "Sebkha Tah"],
+  "language": "eng",
+  "notes": "Manuscript, closed water-salt models, terrain pipeline (Copernicus GLO-30) and all outputs. Analysis carried out by several independent computational (generative AI) branches under the author's direction; see the paper section on analysis branches."
+}

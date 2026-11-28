@@ -1,0 +1,15 @@
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}
+\setsansfont{DejaVu Sans}
+\setmonofont{DejaVu Sans Mono}
+\usepackage{newunicodechar}
+\usepackage{longtable,booktabs,array}
+\renewcommand{\arraystretch}{1.15}
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\footnotesize}
+\usepackage{microtype}
+\usepackage{xurl}
+\sloppy
+\newfontfamily\symfont{DejaVu Sans}
+\newunicodechar{✓}{{\symfont ✓}}
+\newunicodechar{✗}{{\symfont ✗}}

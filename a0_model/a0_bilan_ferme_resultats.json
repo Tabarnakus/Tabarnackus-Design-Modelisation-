@@ -1,0 +1,383 @@
+{
+ "recalage_Computer": {
+  "Q_m3s": 100.0,
+  "ED_sur_tout_le_debit": [
+   {
+    "kWh_m3": 2.5,
+    "MW": 900.0,
+    "TWh_an": 7.884
+   },
+   {
+    "kWh_m3": 4.5,
+    "MW": 1620.0,
+    "TWh_an": 14.191
+   },
+   {
+    "kWh_m3": 7.0,
+    "MW": 2520.0,
+    "TWh_an": 22.075
+   }
+  ],
+  "reponse_review": {
+   "puissance_corrigee_MW": 900.0,
+   "energie_corrigee_TWh_an": 7.884,
+   "valeur_erronee_du_log": "250 MW / 2,19 TWh/an",
+   "kWh_par_kg_sel_retire": 0.132,
+   "eau_maintenue_au_lac_km3_an": 1.198,
+   "kWh_par_m3_eau_maintenue": 6.58,
+   "note": "6,6 kWh/m3 et 0,13 kWh/kg du log étaient déjà cohérents avec 900 MW ; seule la ligne 250 MW / 2,19 TWh est fausse."
+  },
+  "avec_recuperation_ED_80pct": {
+   "prise_m3s": 125.0,
+   "concentre_m3s": 25.0,
+   "MW_si_kWh_par_m3_livre": 900.0,
+   "MW_si_kWh_par_m3_traite": 1125.0
+  },
+  "couverture_hydro_10m3s": {
+   "2.5_kWh_m3": "102 %",
+   "4.5_kWh_m3": "57 %",
+   "7.0_kWh_m3": "37 %"
+  },
+  "surface_lac_100m3s": {
+   "E_2.2_km2": 1433.0,
+   "E_1.75_km2": 1802.0
+  },
+  "chapeau_121km2_appoint_m3s": {
+   "E_2.2": 8.44,
+   "E_1.75": 6.71
+  }
+ },
+ "residu_DA_original": {
+  "Q_km3_an": 1.5768,
+  "evap_cellules_km3_an": [
+   0.3462,
+   0.4272,
+   0.2225
+  ],
+  "capacite_evap_totale_km3_an": 0.9959,
+  "residu_cellule3_km3_an": 0.5809,
+  "residu_m3s": 18.42,
+  "causes": [
+   "Cellule 3 sans bilan d'eau (volume fixe, pas d'évaporation calculée)",
+   "Piège de fond qui déplace 18 % du sel SANS eau",
+   "628 km2 correspondent à 35,8 m3/s (cascade DA), pas aux 50 m3/s injectés"
+  ]
+ },
+ "simulations_fermees": {
+  "R1_50m3s_brut_piege_k1.5": {
+   "params": {
+    "Q_m3s": 50.0,
+    "S_in": 38.0,
+    "A1": 200.0,
+    "A2": 250.0,
+    "h1": 12.0,
+    "h2": 15.0,
+    "h3": 20.0,
+    "f_w": 0.12,
+    "k": 1.5
+   },
+   "trajectoire": [
+    {
+     "an": 0,
+     "s1": 38.0,
+     "s2": 38.0,
+     "s3": 38.0,
+     "A3_km2": 178.0,
+     "A_tot_km2": 628.0,
+     "halite_cum_Mt": 0.0,
+     "residu_eau_km3": 0.0,
+     "residu_sel_Mt": 0.0
+    },
+    {
+     "an": 5,
+     "s1": 47.9,
+     "s2": 56.9,
+     "s3": 61.3,
+     "A3_km2": 277.3,
+     "A_tot_km2": 727.3,
+     "halite_cum_Mt": 0.0,
+     "residu_eau_km3": -5.33e-15,
+     "residu_sel_Mt": -6.82e-13
+    },
+    {
+     "an": 10,
+     "s1": 48.6,
+     "s2": 67.1,
+     "s3": 86.6,
+     "A3_km2": 346.1,
+     "A_tot_km2": 796.1,
+     "halite_cum_Mt": 0.0,
+     "residu_eau_km3": 1.6e-14,
+     "residu_sel_Mt": -2.5e-12
+    },
+    {
+     "an": 20,
+     "s1": 48.7,
+     "s2": 73.1,
+     "s3": 136.2,
+     "A3_km2": 431.9,
+     "A_tot_km2": 881.9,
+     "halite_cum_Mt": 0.0,
+     "residu_eau_km3": 7.11e-15,
+     "residu_sel_Mt": 3.64e-12
+    },
+    {
+     "an": 30,
+     "s1": 48.7,
+     "s2": 74.1,
+     "s3": 183.0,
+     "A3_km2": 484.0,
+     "A_tot_km2": 934.0,
+     "halite_cum_Mt": 0.0,
+     "residu_eau_km3": 2.84e-14,
+     "residu_sel_Mt": -7.37e-11
+    },
+    {
+     "an": 50,
+     "s1": 48.7,
+     "s2": 74.3,
+     "s3": 267.3,
+     "A3_km2": 555.4,
+     "A_tot_km2": 1005.4,
+     "halite_cum_Mt": 0.0,
+     "residu_eau_km3": -1.42e-13,
+     "residu_sel_Mt": 1.31e-10
+    },
+    {
+     "an": 75,
+     "s1": 48.7,
+     "s2": 74.3,
+     "s3": 320.0,
+     "A3_km2": 622.6,
+     "A_tot_km2": 1072.6,
+     "halite_cum_Mt": 482.9,
+     "residu_eau_km3": -4.12e-13,
+     "residu_sel_Mt": 2.14e-10
+    },
+    {
+     "an": 100,
+     "s1": 48.7,
+     "s2": 74.3,
+     "s3": 320.0,
+     "A3_km2": 642.2,
+     "A_tot_km2": 1092.2,
+     "halite_cum_Mt": 1855.6,
+     "residu_eau_km3": -2.84e-14,
+     "residu_sel_Mt": -5.26e-10
+    }
+   ],
+   "A3_equilibre_analytique_km2": null,
+   "halite_m_par_siecle_sur_A3_final": 5.3
+  },
+  "R2_50m3s_brut_sans_stratif_k1": {
+   "params": {
+    "Q_m3s": 50.0,
+    "S_in": 38.0,
+    "A1": 200.0,
+    "A2": 250.0,
+    "h1": 12.0,
+    "h2": 15.0,
+    "h3": 20.0,
+    "f_w": 0.18,
+    "k": 1.0
+   },
+   "trajectoire": [
+    {
+     "an": 0,
+     "s1": 38.0,
+     "s2": 38.0,
+     "s3": 38.0,
+     "A3_km2": 178.0,
+     "A_tot_km2": 628.0,
+     "halite_cum_Mt": 0.0,
+     "residu_eau_km3": 0.0,
+     "residu_sel_Mt": 0.0
+    },
+    {
+     "an": 5,
+     "s1": 47.9,
+     "s2": 60.2,
+     "s3": 59.1,
+     "A3_km2": 277.4,
+     "A_tot_km2": 727.4,
+     "halite_cum_Mt": 0.0,
+     "residu_eau_km3": 9.77e-15,
+     "residu_sel_Mt": -4.55e-13
+    },
+    {
+     "an": 10,
+     "s1": 48.6,
+     "s2": 72.9,
+     "s3": 83.5,
+     "A3_km2": 346.3,
+     "A_tot_km2": 796.3,
+     "halite_cum_Mt": 0.0,
+     "residu_eau_km3": 1.42e-14,
+     "residu_sel_Mt": -2.39e-12
+    },
+    {
+     "an": 20,
+     "s1": 48.7,
+     "s2": 81.1,
+     "s3": 132.6,
+     "A3_km2": 432.2,
+     "A_tot_km2": 882.2,
+     "halite_cum_Mt": 0.0,
+     "residu_eau_km3": 0.0,
+     "residu_sel_Mt": 1.82e-12
+    },
+    {
+     "an": 30,
+     "s1": 48.7,
+     "s2": 82.7,
+     "s3": 179.5,
+     "A3_km2": 484.4,
+     "A_tot_km2": 934.4,
+     "halite_cum_Mt": 0.0,
+     "residu_eau_km3": 7.11e-14,
+     "residu_sel_Mt": -7.41e-11
+    },
+    {
+     "an": 50,
+     "s1": 48.7,
+     "s2": 83.0,
+     "s3": 264.1,
+     "A3_km2": 555.9,
+     "A_tot_km2": 1005.9,
+     "halite_cum_Mt": 0.0,
+     "residu_eau_km3": -1.42e-13,
+     "residu_sel_Mt": 1.3e-10
+    },
+    {
+     "an": 75,
+     "s1": 48.7,
+     "s2": 83.1,
+     "s3": 320.0,
+     "A3_km2": 624.3,
+     "A_tot_km2": 1074.3,
+     "halite_cum_Mt": 438.8,
+     "residu_eau_km3": -3.13e-13,
+     "residu_sel_Mt": 2.09e-10
+    },
+    {
+     "an": 100,
+     "s1": 48.7,
+     "s2": 83.1,
+     "s3": 320.0,
+     "A3_km2": 645.0,
+     "A_tot_km2": 1095.0,
+     "halite_cum_Mt": 1804.6,
+     "residu_eau_km3": -7.39e-13,
+     "residu_sel_Mt": -5.07e-10
+    }
+   ],
+   "A3_equilibre_analytique_km2": null,
+   "halite_m_par_siecle_sur_A3_final": 5.2
+  },
+  "R3_35.82m3s_22.23gL_cascade_DA": {
+   "params": {
+    "Q_m3s": 35.82,
+    "S_in": 22.23,
+    "A1": 200.0,
+    "A2": 250.0,
+    "h1": 12.0,
+    "h2": 15.0,
+    "h3": 20.0,
+    "f_w": 0.12,
+    "k": 1.5
+   },
+   "trajectoire": [
+    {
+     "an": 0,
+     "s1": 22.2,
+     "s2": 22.2,
+     "s3": 22.2,
+     "A3_km2": 178.0,
+     "A_tot_km2": 628.0,
+     "halite_cum_Mt": 0.0,
+     "residu_eau_km3": 0.0,
+     "residu_sel_Mt": 0.0
+    },
+    {
+     "an": 5,
+     "s1": 30.2,
+     "s2": 35.9,
+     "s3": 36.4,
+     "A3_km2": 184.2,
+     "A_tot_km2": 634.2,
+     "halite_cum_Mt": 0.0,
+     "residu_eau_km3": -2.66e-15,
+     "residu_sel_Mt": 7.39e-13
+    },
+    {
+     "an": 10,
+     "s1": 31.8,
+     "s2": 48.4,
+     "s3": 55.3,
+     "A3_km2": 189.2,
+     "A_tot_km2": 639.2,
+     "halite_cum_Mt": 0.0,
+     "residu_eau_km3": -7.11e-15,
+     "residu_sel_Mt": -4.89e-12
+    },
+    {
+     "an": 20,
+     "s1": 32.2,
+     "s2": 63.9,
+     "s3": 99.9,
+     "A3_km2": 200.8,
+     "A_tot_km2": 650.8,
+     "halite_cum_Mt": 0.0,
+     "residu_eau_km3": -1.07e-14,
+     "residu_sel_Mt": 1.07e-11
+    },
+    {
+     "an": 30,
+     "s1": 32.2,
+     "s2": 71.3,
+     "s3": 146.5,
+     "A3_km2": 213.1,
+     "A_tot_km2": 663.1,
+     "halite_cum_Mt": 0.0,
+     "residu_eau_km3": 3.55e-14,
+     "residu_sel_Mt": -2.92e-11
+    },
+    {
+     "an": 50,
+     "s1": 32.2,
+     "s2": 76.2,
+     "s3": 232.9,
+     "A3_km2": 238.0,
+     "A_tot_km2": 688.0,
+     "halite_cum_Mt": 0.0,
+     "residu_eau_km3": 6.39e-14,
+     "residu_sel_Mt": -7.73e-12
+    },
+    {
+     "an": 75,
+     "s1": 32.2,
+     "s2": 77.2,
+     "s3": 320.0,
+     "A3_km2": 268.8,
+     "A_tot_km2": 718.8,
+     "halite_cum_Mt": 12.0,
+     "residu_eau_km3": 4.26e-14,
+     "residu_sel_Mt": 1.74e-10
+    },
+    {
+     "an": 100,
+     "s1": 32.2,
+     "s2": 77.4,
+     "s3": 320.0,
+     "A3_km2": 283.7,
+     "A_tot_km2": 733.7,
+     "halite_cum_Mt": 543.9,
+     "residu_eau_km3": -1.42e-13,
+     "residu_sel_Mt": -6e-11
+    }
+   ],
+   "A3_equilibre_analytique_km2": null,
+   "halite_m_par_siecle_sur_A3_final": 4.6
+  }
+ }
+}

@@ -1,0 +1,8 @@
+numpy==2.2.4
+scipy==1.15.3
+GDAL==3.10.3
+pyproj==3.7.1
+matplotlib==3.10.1
+shapely==2.1.2
+osmium==4.1.1
+pytest==8.4.2

@@ -1,0 +1,297 @@
+{
+  "T5": {
+    "ro": {
+      "permeate_m3s": 1.1098427194317606,
+      "feed_m3s": 2.4663171542928013,
+      "concentrate_m3s": 1.3564744348610407,
+      "concentrate_g_L": 68.68181818181819
+    },
+    "cases": [
+      {
+        "injection": "external",
+        "year100": {
+          "s1_g_L": 39.5786099168787,
+          "s2_g_L": 66.01393254535506,
+          "s3_g_L": 320.0,
+          "A3_km2": 737.2502610944348,
+          "total_including_C0_km2": 1138.8990593725548,
+          "halite_Mt": 2399.299127907616
+        },
+        "delta": {
+          "s1_g_L": 0.0,
+          "s2_g_L": 0.0,
+          "s3_g_L": 0.0,
+          "A3_km2": 0.0,
+          "total_including_C0_km2": 0.0,
+          "halite_Mt": 0.0
+        },
+        "max_water_residual": 6.591011346071187e-13,
+        "max_salt_residual": 1.2386177663672194e-12
+      },
+      {
+        "injection": "C2",
+        "year100": {
+          "s1_g_L": 39.5786099168787,
+          "s2_g_L": 66.15179138585722,
+          "s3_g_L": 320.0,
+          "A3_km2": 770.3989933191941,
+          "total_including_C0_km2": 1172.0477915973142,
+          "halite_Mt": 2447.1609328462528
+        },
+        "delta": {
+          "s1_g_L": 0.0,
+          "s2_g_L": 0.13785884050216168,
+          "s3_g_L": 0.0,
+          "A3_km2": 33.14873222475933,
+          "total_including_C0_km2": 33.14873222475944,
+          "halite_Mt": 47.86180493863685
+        },
+        "max_water_residual": 2.889343126680213e-13,
+        "max_salt_residual": 3.6838600361968104e-13
+      },
+      {
+        "injection": "C3",
+        "year100": {
+          "s1_g_L": 39.5786099168787,
+          "s2_g_L": 66.01393254535499,
+          "s3_g_L": 320.0,
+          "A3_km2": 770.3989933191941,
+          "total_including_C0_km2": 1172.0477915973142,
+          "halite_Mt": 2447.7754760088615
+        },
+        "delta": {
+          "s1_g_L": 0.0,
+          "s2_g_L": -7.105427357601002e-14,
+          "s3_g_L": 0.0,
+          "A3_km2": 33.14873222475933,
+          "total_including_C0_km2": 33.14873222475944,
+          "halite_Mt": 48.47634810124555
+        },
+        "max_water_residual": 2.7936281212858327e-13,
+        "max_salt_residual": 3.6370647217013036e-13
+      }
+    ]
+  },
+  "T6": {
+    "source_z_m": -91.44999694824219,
+    "q_m3s": 5.9375,
+    "length_km": 463.46598679390667,
+    "intercell_km": 381.79069621797095,
+    "connector_km": 1.808583631202695,
+    "coast_km": 79.86670694473304,
+    "coast_crest_m": 222.23951721191406,
+    "max_tunnel_overburden_m": 255.34726591432656,
+    "max_graded_above_ground_m": 17.63573835267502,
+    "cases": [
+      {
+        "alignment": "tunnel_cotier",
+        "ratio_to_Pmax": 1.3356142348994675,
+        "D_m": 2.0,
+        "velocity_m_s": 1.8899649492162571,
+        "length_km": 463.46598679390667,
+        "static_crest_m": 91.44999694824219,
+        "friction_m": 506.26466253142024,
+        "head_pressurised_m": 597.7146594796624,
+        "power_MW": 52.222516584569185,
+        "conservative_MW": 52.22251658456919
+      },
+      {
+        "alignment": "tunnel_cotier",
+        "ratio_to_Pmax": 0.5750414576085401,
+        "D_m": 2.5,
+        "velocity_m_s": 1.2095775674984046,
+        "length_km": 463.46598679390667,
+        "static_crest_m": 91.44999694824219,
+        "friction_m": 165.8928046182958,
+        "head_pressurised_m": 257.342801566538,
+        "power_MW": 22.484120992493917,
+        "conservative_MW": 22.484120992493917
+      },
+      {
+        "alignment": "tunnel_cotier",
+        "ratio_to_Pmax": 0.35332150925989264,
+        "D_m": 3.0,
+        "velocity_m_s": 0.8399844218738921,
+        "length_km": 463.46598679390667,
+        "static_crest_m": 91.44999694824219,
+        "friction_m": 66.66859753500185,
+        "head_pressurised_m": 158.118594483244,
+        "power_MW": 13.814871012061802,
+        "conservative_MW": 13.814871012061808
+      },
+      {
+        "alignment": "surface_crete",
+        "ratio_to_Pmax": 1.6841163474345888,
+        "D_m": 2.0,
+        "velocity_m_s": 1.8899649492162571,
+        "length_km": 463.46598679390667,
+        "static_crest_m": 313.68951416015625,
+        "friction_m": 506.26466253142024,
+        "head_pressurised_m": 753.676475458325,
+        "power_MW": 65.84894918469243,
+        "conservative_MW": 71.63965265322325
+      },
+      {
+        "alignment": "surface_crete",
+        "ratio_to_Pmax": 1.0231140498358002,
+        "D_m": 2.5,
+        "velocity_m_s": 1.2095775674984046,
+        "length_km": 463.46598679390667,
+        "static_crest_m": 313.68951416015625,
+        "friction_m": 165.8928046182958,
+        "head_pressurised_m": 457.86444163834017,
+        "power_MW": 40.00375934857979,
+        "conservative_MW": 41.90125706114797
+      },
+      {
+        "alignment": "surface_crete",
+        "ratio_to_Pmax": 0.8304205960890582,
+        "D_m": 3.0,
+        "velocity_m_s": 0.8399844218738921,
+        "length_km": 463.46598679390667,
+        "static_crest_m": 313.68951416015625,
+        "friction_m": 66.66859753500185,
+        "head_pressurised_m": 371.6301839607381,
+        "power_MW": 32.469445307082175,
+        "conservative_MW": 33.23200708071587
+      },
+      {
+        "alignment": "profil_gradue",
+        "ratio_to_Pmax": 1.3356142348994675,
+        "D_m": 2.0,
+        "velocity_m_s": 1.8899649492162571,
+        "length_km": 463.46598679390667,
+        "static_crest_m": 91.44999694824219,
+        "friction_m": 506.26466253142024,
+        "head_pressurised_m": 597.7146594796624,
+        "power_MW": 52.222516584569185,
+        "conservative_MW": 52.22251658456919
+      },
+      {
+        "alignment": "profil_gradue",
+        "ratio_to_Pmax": 0.5750414576085401,
+        "D_m": 2.5,
+        "velocity_m_s": 1.2095775674984046,
+        "length_km": 463.46598679390667,
+        "static_crest_m": 91.44999694824219,
+        "friction_m": 165.8928046182958,
+        "head_pressurised_m": 257.342801566538,
+        "power_MW": 22.484120992493917,
+        "conservative_MW": 22.484120992493917
+      },
+      {
+        "alignment": "profil_gradue",
+        "ratio_to_Pmax": 0.35332150925989264,
+        "D_m": 3.0,
+        "velocity_m_s": 0.8399844218738921,
+        "length_km": 463.46598679390667,
+        "static_crest_m": 91.44999694824219,
+        "friction_m": 66.66859753500185,
+        "head_pressurised_m": 158.118594483244,
+        "power_MW": 13.814871012061802,
+        "conservative_MW": 13.814871012061808
+      }
+    ],
+    "mixing": [
+      {
+        "target_g_L": 50,
+        "seawater_m3s": 133.59375,
+        "total_m3s": 139.53125
+      },
+      {
+        "target_g_L": 70,
+        "seawater_m3s": 46.38671875,
+        "total_m3s": 52.32421875
+      }
+    ]
+  },
+  "T7": {
+    "osm_wells_count": 170,
+    "aquifer_wells_count": 4,
+    "patches_largest": [
+      {
+        "area_km2": 17.14591486000753,
+        "interior_lonlat": [
+          26.566527776935548,
+          29.28388219124383
+        ]
+      },
+      {
+        "area_km2": 3.731043525610817,
+        "interior_lonlat": [
+          26.58673611030924,
+          29.362648613184856
+        ]
+      },
+      {
+        "area_km2": 2.0386246493910734,
+        "interior_lonlat": [
+          26.585855235379785,
+          29.333826579771458
+        ]
+      }
+    ],
+    "area_search_km2": 1417.995199313405,
+    "wellfree_km2": 1417.9951993134039,
+    "outside_root_km2": 41.261847739589406,
+    "area_before_perched_km2": 29.80936439156991,
+    "perched_excluded_km2": 4.314007564332735,
+    "area_eligible_km2": 25.495356827237263,
+    "patches": 107,
+    "largest_km2": 17.14591486000753,
+    "max_PV_GWp": 1.0198142730894906,
+    "salt_Mt_y": 59.9184,
+    "first_century_Mt": 2497.852963376285,
+    "rows": [
+      {
+        "height_m": 10,
+        "year_km2": 4.609107692307692,
+        "century_km2": 460.91076923076923,
+        "startup_century_km2": 192.1425356443296,
+        "PV_added_GWp_y": 0.1843643076923077,
+        "PV_century_GWp": 18.43643076923077,
+        "years_screen": 5.531516842140051
+      },
+      {
+        "height_m": 15,
+        "year_km2": 3.0727384615384614,
+        "century_km2": 307.2738461538462,
+        "startup_century_km2": 128.0950237628864,
+        "PV_added_GWp_y": 0.12290953846153846,
+        "PV_century_GWp": 12.290953846153847,
+        "years_screen": 8.297275263210077
+      },
+      {
+        "height_m": 20,
+        "year_km2": 2.304553846153846,
+        "century_km2": 230.45538461538462,
+        "startup_century_km2": 96.0712678221648,
+        "PV_added_GWp_y": 0.09218215384615384,
+        "PV_century_GWp": 9.218215384615386,
+        "years_screen": 11.063033684280102
+      }
+    ],
+    "PV_needs": [
+      {
+        "use": "B",
+        "GWp": 0.7,
+        "area_needed_km2": 17.5
+      },
+      {
+        "use": "C0_10",
+        "GWp": 0.0479452,
+        "area_needed_km2": 1.19863
+      },
+      {
+        "use": "C0_20",
+        "GWp": 0.0958904,
+        "area_needed_km2": 2.39726
+      },
+      {
+        "use": "C0_50",
+        "GWp": 0.239726,
+        "area_needed_km2": 5.99315
+      }
+    ]
+  }
+}
