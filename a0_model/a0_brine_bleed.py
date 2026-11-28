@@ -13,7 +13,7 @@ import csv, gzip, json, math, os, sys
 from bisect import bisect_right
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CODEX = os.path.join(HERE, "..", "terrain", "qattara_hypsometry")
+TERRAIN = os.path.join(HERE, "..", "terrain", "qattara_hypsometry")
 SEC = 31536000
 SIN, SAT = 38.0, 320.0
 DENSITY = 2160 * (1 - 0.25)          # Mt per km3 of deposit (terrain-branch convention)
@@ -97,13 +97,13 @@ def simulate(q_m3s, a1, v1, a2, v2, geom, bleed_m3s=0.0, fw=0.12, k=1.5, years=3
 
 
 def main():
-    geom = Curve(os.path.join(CODEX, "out", "storage_Ouest.csv.gz"))
+    geom = Curve(os.path.join(TERRAIN, "out", "storage_Ouest.csv.gz"))
     a1, v1, a2, v2 = 45.75843737364, 0.050398031596079, 345.89036090448, 1.008586980104
     Q = 50.0
     b_full = Q * SIN / SAT                      # 5.9375 m3/s: whole salt input at saturation
     out = {"inputs": dict(Q_m3s=Q, bleed_full_m3s=b_full, a1=a1, a2=a2)}
     # Non-regression against the terrain branch (b = 0)
-    ref = json.load(open(os.path.join(CODEX, "out", "scenarios_results.json")))
+    ref = json.load(open(os.path.join(TERRAIN, "out", "scenarios_results.json")))
     r = next(x for x in ref if x["layout"] == "Ouest" and x["Q_m3s"] == 50 and x["trap"] == "central")
     checks = {}
     for coupled, key in [(False, "fixed_bed"), (True, "sediment_displacement")]:
