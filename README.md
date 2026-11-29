@@ -2,6 +2,8 @@
 
 Design and modelling of a modular, self-sorting compartmentalized lake for an endorheic desert depression below sea level, applied to the Qattara Depression (Egypt). Evaporation, gravity and density-driven exchange separate salt passively across a cascade of cells: a near-marine inlet cell, an intermediate cell and a terminal crystallizer.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24639361.svg)](https://doi.org/10.5281/zenodo.24639361)
+
 **Status:** preprint v1.0 (28 November 2026). This is a design-and-modelling paper, not a project proposal: it bounds a design space.
 
 **Paper:** [`paper/Qattara_self_sorting_lake_v1.0.pdf`](paper/Qattara_self_sorting_lake_v1.0.pdf) · source [`paper/PAPER_design_modelling_v12.md`](paper/PAPER_design_modelling_v12.md)

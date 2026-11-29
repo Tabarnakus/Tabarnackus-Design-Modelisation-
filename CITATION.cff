@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "Design and Modelling of Self-Sorting Compartmentalized Saline Lakes in Endorheic Desert Depressions: Application to the Qattara Depression"
 type: software
+doi: "10.5281/zenodo.24639361"
 version: "1.0"
 date-released: "2026-11-28"
 authors:
