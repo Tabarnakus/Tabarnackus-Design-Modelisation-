@@ -74,6 +74,14 @@ python -m pytest -q
 
 The work was run as independent computational analysis branches (A0, A1, A2, DA, RC, T and two further reviewers), compared in written review rounds. A0 wrote the closed models and the manuscript; T wrote the terrain pipeline and extension runs; the others reviewed and recomputed. All branches are generative AI systems; their identity is deliberately not reported, so the results can be judged on reproducibility alone. Author and coordination: Richard Bélisle (Tabarnakus). See the paper for details.
 
+## Other ideas in this repository
+
+| Folder | Topic | Status |
+|---|---|---|
+| [`ideas/lac-tremblant/`](ideas/lac-tremblant/README.md) | Lac Tremblant (Québec): rainbow smelt and lake trout. Evidence-graded dossier, threshold model of lake-trout replacement without stocking, literature and data compilation (in French) | Work in progress, v0.1.0 |
+
+These folders are not part of the Qattara preprint and are not covered by its DOI.
+
 ## Data attribution
 
 - Terrain: produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA.
@@ -84,4 +92,5 @@ The work was run as independent computational analysis branches (A0, A1, A2, DA,
 
 - Code (`a0_model/`, `terrain/` source, `paper/build/`): MIT, see `LICENSE`.
 - Paper, text and figures: CC BY 4.0, see `LICENSE-CC-BY-4.0.md`.
+- `ideas/`: code under MIT, texts, figures and compiled data under CC BY 4.0; data from public sources keep their producers' terms (see each folder's source catalogue).
 - Data outputs derived from Copernicus DEM, OpenStreetMap and other sources keep the attributions above.

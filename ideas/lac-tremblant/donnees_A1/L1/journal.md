@@ -1,0 +1,41 @@
+# Journal de L1
+
+Voir les conflits thématiques et leur incidence dans [le registre commun](../L7/lacunes.md).
+
+- C · Fécondité · central introuvable
+- C · Température de fraie · central introuvable
+- C · Incubation · central introuvable
+- C · Âge habituel de maturité · central introuvable
+- C · Longévité maximale rapportée · minimum introuvable, central introuvable
+- C · Éclosion contrôlée eau douce/saumâtre · central introuvable
+- C · Durée fraie après ouverture · central introuvable
+- D · Âge par taille · minimum introuvable, maximum introuvable
+- D · Âge des reproducteurs · minimum introuvable, maximum introuvable
+- D · Mortalité après remise à l’eau · minimum introuvable, maximum introuvable
+- D · BPUE seuil · minimum introuvable, maximum introuvable
+- D · BPUE femelles seuil · minimum introuvable, maximum introuvable
+- C · Survie larvaire jusqu’à la recrue · minimum introuvable, central introuvable, maximum introuvable
+- C · Mortalité adulte · minimum introuvable, maximum introuvable
+- C · Fidélité natale · minimum introuvable, central introuvable, maximum introuvable
+- C · Débit acceptable et accès · minimum introuvable, central introuvable, maximum introuvable
+- C · Granulométrie et sédiments fins · minimum introuvable, central introuvable, maximum introuvable
+- C · Oxygène interstitiel · minimum introuvable, central introuvable, maximum introuvable
+- C · Chlorures œufs et larves · minimum introuvable, central introuvable, maximum introuvable
+- C · Seuil thermique par taille · minimum introuvable, central introuvable, maximum introuvable
+- C · Fraction de fraie lacustre · minimum introuvable, central introuvable, maximum introuvable
+- C · Délai débâcle–fraie · minimum introuvable, central introuvable, maximum introuvable
+- D · Taille à maturité par sexe · minimum introuvable, central introuvable, maximum introuvable
+- D · Survie œuf–recrue · minimum introuvable, central introuvable, maximum introuvable
+- D · Survie post-ensemencement par stade · minimum introuvable, central introuvable, maximum introuvable
+- D · Mortalité par pêche · minimum introuvable, central introuvable, maximum introuvable
+- D · Ration consommée par âge · minimum introuvable, maximum introuvable
+- D · Réponse de condition aux proies · minimum introuvable, central introuvable, maximum introuvable
+- D · Vitesse de rétablissement sans soutien · minimum introuvable, central introuvable, maximum introuvable
+- E · Abondance de maskinongé · minimum introuvable, central introuvable, maximum introuvable
+- E · Prédation sur géniteurs de touladi · minimum introuvable, central introuvable, maximum introuvable
+- E · Recrutement climatique de l’achigan · minimum introuvable, central introuvable, maximum introuvable
+- E · Consommation d’éperlan par ouananiche · minimum introuvable, central introuvable, maximum introuvable
+- E · Prédation achigan sur alevins de maskinongé · minimum introuvable, central introuvable, maximum introuvable
+- C · Oxygène dissous, survie réduite en essai · minimum introuvable, maximum introuvable
+- C · Mortalité des larves de 0 à 45 jours · minimum introuvable, maximum introuvable
+- C · Croissance larvaire, cohortes précoces et tardives · central introuvable
