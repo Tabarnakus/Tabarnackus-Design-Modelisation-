@@ -5,9 +5,23 @@
   "version": "1.0",
   "license": "cc-by-4.0",
   "creators": [
-    {"name": "Bélisle, Richard", "affiliation": "Independent researcher, Québec, Canada"}
+    {
+      "name": "Bélisle, Richard",
+      "affiliation": "Independent researcher, Québec, Canada"
+    }
   ],
-  "keywords": ["Qattara Depression", "saline lake", "endorheic basin", "water-salt balance", "seawater conveyance", "hypsometry", "brine management", "Chott Melrhir", "Sebkha Tah"],
+  "keywords": [
+    "Qattara Depression",
+    "saline lake",
+    "endorheic basin",
+    "water-salt balance",
+    "seawater conveyance",
+    "hypsometry",
+    "brine management",
+    "Chott Melrhir",
+    "Sebkha Tah"
+  ],
   "language": "eng",
-  "notes": "Manuscript, closed water-salt models, terrain pipeline (Copernicus GLO-30) and all outputs. Analysis carried out by several independent computational (generative AI) branches under the author's direction; see the paper section on analysis branches."
+  "notes": "Manuscript, closed water-salt models, terrain pipeline (Copernicus GLO-30) and all outputs. Analysis carried out by several independent computational (generative AI) branches under the author's direction; see the paper section on analysis branches.",
+  "description": "<p>Proposals to channel Mediterranean seawater into Egypt's Qattara Depression have been studied since 1933 and were rejected in May 2026 over aquifer salinization, risk to the Siwa Oasis, petroleum concessions and cost. Every such scheme meets the same constraint: an endorheic basin keeps all the salt it receives. We present the design and modelling of a modular, self-sorting compartmentalized lake in which evaporation, gravity and density-driven exchange separate salt passively across a cascade of cells. We prove three design rules: a flushed inlet cell holds a steady near-marine salinity; a bottom brine trap lowers downstream salinity only if it withdraws water saltier than the downstream cell; and long-term halite deposition equals the salt input. A closed water–salt model on a 30 m terrain model shows that a 50 m³/s module settles into cells at 40 g/L (46 km²), 67 g/L (346 km²) and saturation (728 km²). It needs at least 24.4 m³/s, runs 300 years without salt harvest and recovers at most 39 MW. A bleed of 5.9 m³/s of saturated brine, returned to the sea through the conveyance tunnel for about 14 MW, stops net deposition and removes the lifetime limit. The governing open question is the 160–190 km transfer between natural sub-basins: evaporation is negligible, but seepage violates aquifer protection unless the transfer is sealed. On two other depressions the model transfers but the layout does not: Sebkha Tah has no natural cascade, and Chott Melrhir is compliant only at 16–28.5 m³/s, overlaps two Ramsar sites and lacks a gravity supply. We define pass/fail criteria for an isolated pilot and report a capital envelope only as a bound on the design space.</p>"
 }
